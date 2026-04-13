@@ -10,8 +10,8 @@ I build and operate production infrastructure. Currently running a bare-metal Ku
 |---|---|---|
 | **Live App** | [namiview.com](https://namiview.com) | [eks.namiview.com](https://eks.namiview.com) |
 | **Dev Environment** | [dev.namiview.com](https://dev.namiview.com) | -- |
-| **Monitoring** | [grafana.namiview.com](https://grafana.namiview.com) | [grafana.eks.namiview.com](https://grafana.eks.namiview.com) |
-| **GitOps** | [argocd.namiview.com](https://argocd.namiview.com) | [argocd.eks.namiview.com](https://argocd.eks.namiview.com) |
+| **Monitoring** | [grafana.namiview.com](https://grafana.namiview.com) | [grafana-eks.namiview.com](https://grafana-eks.namiview.com) |
+| **GitOps** | [argocd.namiview.com](https://argocd.namiview.com) | [argocd-eks.namiview.com](https://argocd-eks.namiview.com) |
 
 ### Environments
 
